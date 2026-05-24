@@ -11,7 +11,8 @@
 load_sales_data <- function(train_path, stores_path, holidays_path) {
   train <- read_csv(train_path, show_col_types = FALSE)
   stores <- read_csv(stores_path, show_col_types = FALSE)
-  holidays <- read_csv(holidays_path, show_col_types = FALSE)
+  holidays <- read_csv(holidays_path, show_col_types = FALSE) %>%
+    rename(holiday_type = type)
 
   # Join datasets
   joined_data <- train %>%

@@ -19,7 +19,6 @@ print("Validation Report:")
 print(validation_report)
 
 # 3. Clean Data
-# Using weekly aggregation for a smoother analysis
 clean_data <- clean_sales_ts(raw_data, agg_level = "week")
 
 # 4. Compute Base Metrics
@@ -28,7 +27,6 @@ print("Total Sales:")
 print(base_metrics$total_sales)
 
 # 5. Higher-Order Logic Analysis
-# Let's analyze a specific segment: Store Type 'A' in 'Quito'
 quito_analysis <- sales_ts_logic(
   df = clean_data,
   target_city = "Quito",
@@ -45,17 +43,16 @@ print("Management Summary:")
 print(management_report)
 
 # 7. Prognosis / Forecasting
-# Forecast next 30 weeks (since we aggregated by week)
 forecasts <- create_prognosis(clean_data, periods = 30)
 
 # Plot ARIMA
 plot(forecasts$arima, main = "ARIMA Forecast")
 
 # Plot Prophet
-# Prophet has its own built-in plotting function
 plot(prophet::prophet(
   rename(
     summarise(group_by(clean_data, date), sales = sum(sales)),
     ds = date, y = sales
   )
 ), forecasts$prophet)
+
