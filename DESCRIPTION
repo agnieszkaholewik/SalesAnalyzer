@@ -1,11 +1,12 @@
 Package: SalesAnalyzer
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
+Title: Analyze and Forecast Sales Data
+Version: 0.1.0
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    c(person("Agnieszka", "Holewik", role = c("aut", "cre")),
+      person("Katarzyna", "Złotkowska", role = "aut"),
+      person("Karolina", "Gajowa", role = "aut"))
+Description: Provides a comprehensive suite of tools for exploring, analyzing, and predicting sales trends. It integrates various time series forecasting models, including prophet and ARIMA, along with data manipulation and visualization capabilities to streamline the sales analysis workflow.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0

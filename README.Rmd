@@ -20,9 +20,27 @@ The goal of SalesAnalyzer is to provide an internal analytical team with tools t
 
 You can install the development version of SalesAnalyzer from [GitHub](https://github.com/) with:
 
+
 ``` r
-# install.packages("pak")
+# Install 'pak' if you don't have it yet
+install.packages("pak")
+
+# Install SalesAnalyzer from GitHub
 pak::pak("agnieszkaholewik/SalesAnalyzer")
+
+# Load the package and open documentation
+library(SalesAnalyzer)
+help(package = "SalesAnalyzer")
+
+# Install devtools for package development
+install.packages("devtools")
+
+# Load all development functions into the global environment
+devtools::load_all()
+
+# Open and run the workflow.R script line-by-line to see a complete demonstration of the sales analysis and forecasting workflow.
+   
+   
 ```
 
 ## Example
