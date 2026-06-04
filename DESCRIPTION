@@ -2,7 +2,7 @@ Package: SalesAnalyzer
 Title: Analyze and Forecast Sales Data
 Version: 0.1.0
 Authors@R: 
-    c(person("Agnieszka", "Holewik", role = c("aut", "cre")),
+    c(person("Agnieszka", "Holewik", email = "twoj.email@example.com", role = c("aut", "cre")),
       person("Katarzyna", "Złotkowska", role = "aut"),
       person("Karolina", "Gajowa", role = "aut"))
 Description: Provides a comprehensive suite of tools for exploring, analyzing, and predicting sales trends. It integrates various time series forecasting models, including prophet and ARIMA, along with data manipulation and visualization capabilities to streamline the sales analysis workflow.
