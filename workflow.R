@@ -8,7 +8,7 @@ library(dplyr)
 
 # 1. Load Data
 raw_data <- load_sales_data(
-  train_path = "data/train.csv",
+  train_path = "data/train.csv.gz",
   stores_path = "data/stores.csv",
   holidays_path = "data/holidays_events.csv"
 )

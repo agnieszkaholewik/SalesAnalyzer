@@ -7,27 +7,25 @@ insights, visual trends, and future forecasts.
 
 ## Installation
 
-You can install the development version of SalesAnalyzer from
-[GitHub](https://github.com/) with:
+1.  In RStudio, go to **File** -\> **New Project…** -\> **Version
+    Control** -\> **Git**.
+2.  Paste the repository URL:
+    `https://github.com/agnieszkaholewik/SalesAnalyzer.git`
+3.  Choose the local directory where you want to save the project and
+    click **Create Project**.
+4.  RStudio will open the project automatically.
+
+Once the project is open, you can load all development functions and
+explore the workflow:
 
 ``` r
-# Install 'pak' if you don't have it yet
-install.packages("pak")
-
-# Install SalesAnalyzer from GitHub
-pak::pak("agnieszkaholewik/SalesAnalyzer")
-
-# Load the package and open documentation
-library(SalesAnalyzer)
-help(package = "SalesAnalyzer")
-
-# Install devtools for package development
+# Install development tools if needed
 install.packages("devtools")
 
-# Load all development functions into the global environment
+# Load all internal functions into the environment
 devtools::load_all()
 
-# Open and run the workflow.R script line-by-line to see a complete demonstration of the sales analysis and forecasting workflow.
+# Open and run 'workflow.R' from the Files pane to test the project
    
    
 ```
